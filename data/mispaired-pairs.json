@@ -6,24 +6,6 @@
     "note": "皺枯れる writes 皺 (しわ) before 枯れる, so it is しわがれる or its contraction しゃがれる; かれる has nothing for 皺 and belongs to 嗄れる."
   },
   {
-    "id": "1006900",
-    "spelling": "その外",
-    "reading": "そのた",
-    "note": "そのた is その with 他 read た; 外 has no reading た, and その外 is そのほか. Daijisen lists そのた only as 其の他. A restriction was proposed to JMdict on 2026-11-27 (revision 2383857)."
-  },
-  {
-    "id": "1006900",
-    "spelling": "其の外",
-    "reading": "そのた",
-    "note": "そのた is the reading of その他 (他 read た); 外 has no reading た and 其の外 is read そのほか. Kotobank lists その‐ほか【其外・其他】 but gives 外 no た reading."
-  },
-  {
-    "id": "1151710",
-    "spelling": "悪方",
-    "reading": "あくけい",
-    "note": "あくけい is the game term 悪形, a bad shape, with 形 read けい; 方 has no reading けい, and 悪方 is the kabuki role あくがた. A restriction was proposed to JMdict on 2026-11-27 (revision 2383868)."
-  },
-  {
     "id": "1156480",
     "spelling": "意久地",
     "reading": "いきじ",
@@ -46,12 +28,6 @@
     "spelling": "何だ彼だ",
     "reading": "なんだかんだ",
     "note": "彼 is か, so 何だ彼だ is なんだかだ (Kotobank lists it under that reading); なんだかんだ needs the ん that 何だ彼んだ writes in kana."
-  },
-  {
-    "id": "1227450",
-    "spelling": "仇同士",
-    "reading": "てきどうし",
-    "note": "てき is the on reading of 敵; 仇 is キュウ, あだ or かたき, so 仇同士 is かたきどうし. Nihon Kokugo Daijiten gives てきどうし as a variant under 敵同士 only. A restriction was proposed to JMdict on 2026-11-27 (revision 2383873)."
   },
   {
     "id": "1418890",
@@ -78,22 +54,10 @@
     "note": "むかか is the on reading of 無花果 (無 む, 花 か, 果 か); 映 is えい and 日 is じつ, and 映日果 read by its characters is えいじつか."
   },
   {
-    "id": "1574520",
-    "spelling": "冗舌",
-    "reading": "にょうぜつ",
-    "note": "にょう is the go-on reading of 饒 and not a reading of 冗; Nihon Kokugo Daijiten lists にょうぜつ only as 饒舌. A restriction was proposed to JMdict on 2026-11-27 (revision 2383870)."
-  },
-  {
     "id": "1580410",
     "spelling": "上口唇",
     "reading": "じょうしん",
     "note": "じょうしん is the reading of 上唇; nothing in it accounts for 口, which 上口唇 writes for the くち of うわくちびる."
-  },
-  {
-    "id": "1586170",
-    "spelling": "青桐",
-    "reading": "ごとう",
-    "note": "ごとう is the on reading of 梧桐 (梧 ご + 桐 とう); 青 has no reading ご, and 青桐 is あおぎり. Daijisen and Nihon Kokugo Daijiten list ごとう only as 梧桐. A restriction was proposed to JMdict on 2026-11-27 (revision 2383859)."
   },
   {
     "id": "1586550",
@@ -186,60 +150,12 @@
     "note": "性 is read しょう, giving しょうもない; しようもない is the three-mora し・よ・う of 仕様, which 性 cannot write."
   },
   {
-    "id": "2129270",
-    "spelling": "穴を捲る",
-    "reading": "しりをまくる",
-    "note": "穴 is read けつ in this expression and has no reading しり; しりをまくる belongs to the spellings with 尻. Daijisen heads the phrase 穴(けつ)を捲る. A restriction was proposed to JMdict on 2026-11-27 (revision 2383864)."
-  },
-  {
-    "id": "2172380",
-    "spelling": "光桃",
-    "reading": "つばきもも",
-    "note": "つばきもも reads 椿 as つばき; 光 has no such reading. Daijisen lists つばきもも only as 椿桃, and gives 光桃 under the changed form つばいもも. A restriction was proposed to JMdict on 2026-11-27 (revision 2383872)."
-  },
-  {
-    "id": "2172380",
-    "spelling": "油桃",
-    "reading": "つばきもも",
-    "note": "つばきもも reads 椿 as つばき; 油 has no such reading. Daijisen lists つばきもも only as 椿桃, and gives 油桃 under the changed form つばいもも. A restriction was proposed to JMdict on 2026-11-27 (revision 2383872)."
-  },
-  {
-    "id": "2245610",
-    "spelling": "庭火",
-    "reading": "ていりょう",
-    "note": "ていりょう is the on reading of 庭燎 (燎 りょう); 火 has no reading りょう, and 庭火 is にわび. Daijisen and Nihon Kokugo Daijiten list ていりょう only as 庭燎. A restriction was proposed to JMdict on 2026-11-27 (revision 2383862)."
-  },
-  {
-    "id": "2432940",
-    "spelling": "大和鞍",
-    "reading": "わぐら",
-    "note": "わぐら is 倭 or 和 read わ, plus 鞍; 大和 is やまと, so 大和鞍 is やまとぐら. Daijisen and Nihon Kokugo Daijiten list わぐら only as 和鞍 and 倭鞍. A restriction was proposed to JMdict on 2026-11-27 (revision 2383866)."
-  },
-  {
-    "id": "2432960",
-    "spelling": "鞍橋",
-    "reading": "あんが",
-    "note": "あんが is the on reading of 鞍瓦 (瓦 が); 橋 has no reading が, and 鞍橋 is くらぼね. Daijisen and Nihon Kokugo Daijiten list あんが only as 鞍瓦. A restriction was proposed to JMdict on 2026-11-27 (revision 2383865)."
-  },
-  {
-    "id": "2432960",
-    "spelling": "鞍骨",
-    "reading": "あんが",
-    "note": "あんが is the on reading of 鞍瓦 (瓦 が); 骨 has no reading が, and 鞍骨 is くらぼね or あんこつ. Daijisen and Nihon Kokugo Daijiten list あんが only as 鞍瓦. A restriction was proposed to JMdict on 2026-11-27 (revision 2383865)."
-  },
-  {
     "id": "2538260",
     "spelling": "烏滸言",
     "reading": "ちげん",
     "note": "ちげん is the on reading of 痴言 (痴 ち + 言 げん). 烏滸 is おこ, so 烏滸言 is おこごと."
   },
   {
-    "id": "2563860",
-    "spelling": "枕籍",
-    "reading": "ちんしゃ",
-    "note": "しゃ is a reading of 藉 and not of 籍, which is only せき; Nihon Kokugo Daijiten lists ちんしゃ only as 枕藉. A restriction was proposed to JMdict on 2026-11-27 (revision 2383869)."
-  },
-  {
     "id": "2582970",
     "spelling": "キツネに包まれる",
     "reading": "きつねにつままれる",
@@ -262,42 +178,12 @@
     "spelling": "狐に包まれる",
     "reading": "キツネにつままれる",
     "note": "包む is つつむ (or くるむ) and has no reading つまむ; 狐に包まれる is the mistaken form きつねにつつまれる, not つままれる, which is written 摘まれる or 抓まれる."
-  },
-  {
-    "id": "2592080",
-    "spelling": "地下炉",
-    "reading": "じひろ",
-    "note": "じひろ reads the 火 of 地火炉 as ひ; 下 has no reading ひ. Nihon Kokugo Daijiten lists じひろ only as 地火炉. A restriction was proposed to JMdict on 2026-11-27 (revision 2383871)."
-  },
-  {
-    "id": "2598860",
-    "spelling": "監主",
-    "reading": "かんじ",
-    "note": "かんじ reads the 寺 of 監寺 as じ; 主 has no reading じ. Daijisen and Nihon Kokugo Daijiten list かんじ only as 監寺. A restriction was proposed to JMdict on 2026-11-27 (revision 2383875)."
-  },
-  {
-    "id": "2598860",
-    "spelling": "監守",
-    "reading": "かんじ",
-    "note": "かんじ reads the 寺 of 監寺 as じ; 守 has no reading じ. Daijisen and Nihon Kokugo Daijiten list かんじ only as 監寺. A restriction was proposed to JMdict on 2026-11-27 (revision 2383875)."
   },
   {
     "id": "2736380",
-    "spelling": "河郎",
-    "reading": "かはく",
-    "note": "郎 has no reading はく; かはく belongs to 河伯, and 河郎 is かわろう. Daijisen and Nihon Kokugo Daijiten list かはく only as 河伯. A restriction was proposed to JMdict on 2026-11-27 (revision 2383867)."
-  },
-  {
-    "id": "2742590",
-    "spelling": "酒壜",
-    "reading": "しゅへい",
-    "note": "へい is an on reading of 瓶 and not of 壜, which is ドン, タン or びん. Nihon Kokugo Daijiten gives しゅへい as a variant under 酒瓶 only. The references were sent to JMdict on 2026-11-27 (revision 2383876), but that revision leaves the reading unrestricted, so the restriction has still to be proposed."
-  },
-  {
-    "id": "2789180",
-    "spelling": "香袋",
-    "reading": "こうのう",
-    "note": "のう is the on reading of 嚢 and not a reading of 袋; 香袋 is こうぶくろ. Nihon Kokugo Daijiten lists こうのう only as 香嚢. A restriction was proposed to JMdict on 2026-11-27 (revision 2383877)."
+    "spelling": "河伯",
+    "reading": "かわろう",
+    "note": "伯 has no reading ろう (ハ, ハク, ヒャク); かわろう is the reading of 河郎, 郎 read ろう. JMdict restricts かはく to 河伯 but lets かわろう apply to both spellings, so it lacks a restriction of かわろう to 河郎."
   },
   {
     "id": "2863435",
@@ -328,18 +214,6 @@
     "spelling": "掻い掻い",
     "reading": "かゆいかゆい",
     "note": "掻い is かい, from 掻く (to scratch); かゆい is 痒い, a different word and character, and 掻 has no reading かゆ."
-  },
-  {
-    "id": "2871343",
-    "spelling": "降世",
-    "reading": "こうしょう",
-    "note": "しょう is a reading of 生 and not of 世; 降世 is こうせい. Nihon Kokugo Daijiten lists こうしょう only as 降生. A restriction was proposed to JMdict on 2026-11-27 (revision 2383878)."
-  },
-  {
-    "id": "2871343",
-    "spelling": "降世",
-    "reading": "ごうしょう",
-    "note": "しょう is a reading of 生 and not of 世; 降世 is こうせい. Nihon Kokugo Daijiten gives ごうしょう as a variant of こうしょう, which it lists only as 降生. A restriction was proposed to JMdict on 2026-11-27 (revision 2383878)."
   },
   {
     "id": "2872749",

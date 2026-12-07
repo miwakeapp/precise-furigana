@@ -107,13 +107,15 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-  # Commits the update and opens its pull request, from a checkout of its own. The token that can
-  # write to the repository is used only here, where nothing from the job above runs.
+  # Commits the update and opens its pull request, from a checkout of its own. UPDATE_TOKEN is
+  # used only here, where nothing from the job above runs.
   propose:
     needs: update
     if: needs.update.outputs.changed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      review_pr: ${{ steps.propose.outputs.review_pr }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -124,6 +126,7 @@ jobs:
           name: update
           path: ${{ runner.temp }}/update
       - name: Open or update the pull request
+        id: propose
         env:
           GH_TOKEN: ${{ secrets.UPDATE_TOKEN }}
           CLEAN: ${{ needs.update.outputs.clean }}
@@ -161,4 +164,27 @@ jobs:
               --subject "$title" --body "$(tail -n +3 "$update/commit-message.txt")"
           else
             gh pr merge "$BRANCH" --disable-auto || true
+            gh pr view "$BRANCH" --json number --jq '"review_pr=\(.number)"' >> "$GITHUB_OUTPUT"
+          fi
+
+  notify:
+    needs: propose
+    if: needs.propose.outputs.review_pr != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Mention Domenic when the update first needs manual review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ needs.propose.outputs.review_pr }}
+        run: |
+          comments="repos/$GITHUB_REPOSITORY/issues/$PR_NUMBER/comments"
+          notified=$(gh api --paginate "$comments?per_page=100" --jq '
+            .[] | select(.user.login == "github-actions[bot]" and (.body | contains("<!-- dictionary-review-notification -->"))) | .id')
+          if [ -z "$notified" ]; then
+            gh api "$comments" --silent -f body='@domenic This dictionary update needs your review. See the report in the PR description.
+
+          <!-- dictionary-review-notification -->'
           fi

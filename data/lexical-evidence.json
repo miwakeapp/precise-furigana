@@ -6307,17 +6307,6 @@
       ]
     },
     {
-      "id": "N30-20",
-      "spelling": "日不見",
-      "reading": "ひみず",
-      "segments": [["日","ひ"],["不見","みず"]],
-      "reason": "Pinned JMdict entry 2707250 explicitly pairs 日不見 and 日見ず with ひみず. In the fully transparent latter spelling, 日ひ and 見み plus literal ず establish the unchanged 日 boundary. Transfer only that boundary to the same-entry spelling; retain inverted negative predicate 不見 as one みず group. This does not invent individual 不 or 見 readings.",
-      "sources": [
-        {"name":"EDRDG JMdict via scriptin/jmdict-simplified","url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
-        {"name":"Shogakukan dictionaries via Kotobank","url":"https://kotobank.jp/word/ひみず-3165476"}
-      ]
-    },
-    {
       "id": "N30-23",
       "spelling": "○×",
       "reading": "まるばつ",
@@ -6790,17 +6779,6 @@
       "sources": [
         {"name":"English Wiktionary","url":"https://en.wiktionary.org/w/index.php?title=不知火&oldid=92198249"},
         {"name":"Shogakukan dictionaries via Kotobank","url":"https://kotobank.jp/word/不知火の-2051317"}
-      ]
-    },
-    {
-      "id": "N100-076",
-      "spelling": "不見転",
-      "reading": "みずてん",
-      "segments": [["不見","みず"],["転","てん"]],
-      "reason": "The primary word heading separates みず‐てん. Keep the inverted negative phrase 不見みず grouped and ordinary 転てん separate; do not invent individual 不み or 見ず readings.",
-      "sources": [
-        {"name":"Shogakukan dictionaries via Kotobank","url":"https://kotobank.jp/word/不見転-638013"},
-        {"name":"English Wiktionary: pinned explicit local reading allocation","url":"https://en.wiktionary.org/w/index.php?title=%E4%B8%8D&oldid=92693522#Japanese"}
       ]
     },
     {
@@ -9378,17 +9356,6 @@
       ]
     },
     {
-      "id": "RC-014",
-      "spelling": "不寝番",
-      "reading": "ねずばん",
-      "segments": [["不寝","ねず"],["番","ばん"]],
-      "reason": "Only 不寝ねず/番ばん is supported. Daijisen and NKD independently print ねず‐ばん; the negative verb phrase reverses the written order of 不 and 寝, so reject the candidate 不ね/寝ず inner cut.",
-      "sources": [
-        {"name":"English Wiktionary: pinned contextual reading","url":"https://en.wiktionary.org/w/index.php?oldid=93447938"},
-        {"name":"Primary dictionary headword checked in cached HTML","url":"https://kotobank.jp/word/不寝番-594993"}
-      ]
-    },
-    {
       "id": "RC-016",
       "spelling": "御厳",
       "reading": "みいつ",
@@ -10416,16 +10383,6 @@
       "reason": "The source explicitly assigns both complete foreign name groups, including York on 育. This is local sound correspondence only.",
       "sources": [
         {"name":"English Wiktionary: pinned explicit word-local reading allocation","url":"https://en.wiktionary.org/w/index.php?title=%E7%B4%90%E8%82%B2&oldid=86452470#Japanese"}
-      ]
-    },
-    {
-      "id": "RWP-094",
-      "spelling": "不生女",
-      "reading": "うまずめ",
-      "segments": [["不生","うまず"],["女","め"]],
-      "reason": "The inverted negative-verb prefix 不生うまず stays grouped and only the independent female suffix 女め is isolated.",
-      "sources": [
-        {"name":"English Wiktionary: pinned explicit word-local reading allocation","url":"https://en.wiktionary.org/w/index.php?title=%E4%B8%8D%E7%94%9F%E5%A5%B3&oldid=86458598#Japanese"}
       ]
     },
     {
@@ -13218,20 +13175,6 @@
       ]
     },
     {
-      "id": "L23-071-01",
-      "spelling": "不見出",
-      "reading": "みずで",
-      "segments": [["不見","みず"],["出","で"]],
-      "reason": "不見みず is independently attested. 見 supplies み and the negative supplies ず in reversed kanbun order, so the contiguous two-character span must remain together before 出で.",
-      "sources": [
-        {"url":"https://kotobank.jp/word/不見-2079606"},
-        {"url":"https://kotobank.jp/word/見る-640426"},
-        {"url":"https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2019/03/bacb3fe8012f937974f9314afdd8e940.pdf"},
-        {"url":"https://github.com/Doublevil/JmdictFurigana/releases/tag/2.3.1%2B2026-09-25"},
-        {"url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"}
-      ]
-    },
-    {
       "id": "L23-073-01",
       "spelling": "撒奇莱雅",
       "reading": "サキザヤ",
@@ -14958,17 +14901,6 @@
       "reading": "しがいせんしょうきょがたイープロム",
       "segments": [["紫","し"],["外","がい"],["線","せん"],["消","しょう"],["去","きょ"],["型","がた"],["ＥＰＲＯＭ","イープロム"]],
       "reason": "Ordinary compound components fix the complete acronym remainder; no unlisted internal acronym pronunciation is invented. All other already accepted v27 boundaries in this exact word are retained. This is a named local allocation, with no reusable character readings or general substitution rule.",
-      "sources": [
-        {"url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
-        {"url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
-      ]
-    },
-    {
-      "id": "PC200-008",
-      "spelling": "日本不老医学協会",
-      "reading": "にっぽんおいずいがくきょうかい",
-      "segments": [["日","にっ"],["本","ぽん"],["不老","おいず"],["医","い"],["学","がく"],["協","きょう"],["会","かい"]],
-      "reason": "Preserve the organization's attested 不老おいず unit as a group. Independent 日本にっぽん and ordinary 医学協会 components fix its endpoints. All other already accepted v27 boundaries in this exact word are retained. This is a named local allocation, with no reusable character readings or general substitution rule.",
       "sources": [
         {"url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
         {"url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
@@ -17107,17 +17039,6 @@
         {"name":"Pinned JMdict","url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
         {"name":"Pinned KANJIDIC2","url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"},
         {"name":"Previously reviewed exact local fact","url":"https://en.wiktionary.org/w/index.php?oldid=92746250"}
-      ]
-    },
-    {
-      "id": "PCC28-0441",
-      "spelling": "上不見桜",
-      "reading": "うわみずざくら",
-      "segments": [["上","うわ"],["不見","みず"],["桜","ざくら"]],
-      "reason": "Explicit 上うわ and 桜さくら→ざくら bound the opaque multi-character 不見みず in this exact plant name; no internal 不/見 ownership is asserted.",
-      "sources": [
-        {"name":"Pinned JMdict","url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
-        {"name":"Pinned KANJIDIC2","url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
       ]
     },
     {
@@ -20779,39 +20700,6 @@
       ]
     },
     {
-      "id": "PC872-070",
-      "spelling": "不喰芋",
-      "reading": "くわずいも",
-      "segments": [["不喰","くわず"],["芋","いも"]],
-      "reason": "The same entry explicitly supplies 食わず芋. Its literal negative ending and independently listed 芋いも identify the complete negated verb prefix; retain reversed-order 不喰 together. Exact word-local evidence only; no reusableSegments, new reading inventory or general phonological rule. Existing accepted cuts elsewhere in this word are retained.",
-      "sources": [
-        {"url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
-        {"url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
-      ]
-    },
-    {
-      "id": "PC872-071",
-      "spelling": "不識不知",
-      "reading": "しらずしらず",
-      "segments": [["不識","しらず"],["不知","しらず"]],
-      "reason": "The same entry explicitly contains 知らず知らず and 知らず識らず. Each two-character inverted negative group corresponds to one complete repeated しらず unit; do not assign the prefix 不 an arbitrary initial syllable. Exact word-local evidence only; no reusableSegments, new reading inventory or general phonological rule. Existing accepted cuts elsewhere in this word are retained.",
-      "sources": [
-        {"url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
-        {"url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
-      ]
-    },
-    {
-      "id": "PC872-072",
-      "spelling": "不足前",
-      "reading": "たらずまえ",
-      "segments": [["不足","たらず"],["前","まえ"]],
-      "reason": "The independently listed 足た.る verb and 前まえ identify the complete negative prefix and final word. Keep reversed-order 不足たらず together and split only the complete 前 component. Exact word-local evidence only; no reusableSegments, new reading inventory or general phonological rule. Existing accepted cuts elsewhere in this word are retained.",
-      "sources": [
-        {"url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
-        {"url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
-      ]
-    },
-    {
       "id": "PC872-073",
       "spelling": "不知火",
       "reading": "しらぬひ",
@@ -20822,17 +20710,6 @@
         {"url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"},
         {"name":"English Wiktionary","url":"https://en.wiktionary.org/w/index.php?title=不知火&oldid=92198249"},
         {"name":"Shogakukan dictionaries via Kotobank","url":"https://kotobank.jp/word/不知火の-2051317"}
-      ]
-    },
-    {
-      "id": "PC872-074",
-      "spelling": "不知不識",
-      "reading": "しらずしらず",
-      "segments": [["不知","しらず"],["不識","しらず"]],
-      "reason": "The same entry supplies the explicit repeated negative 知らず識らず. Preserve each inverted written pair as a complete しらず group and recover their common word boundary. Exact word-local evidence only; no reusableSegments, new reading inventory or general phonological rule. Existing accepted cuts elsewhere in this word are retained.",
-      "sources": [
-        {"url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
-        {"url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
       ]
     },
     {
@@ -28193,17 +28070,6 @@
       "reason": "Daijisen heads the word ちん‐ぐるま, and ぐるま is the kun reading くるま of 車 with rendaku; 稚児 takes ちん (from ちご).",
       "sources": [
         {"name":"Kotobank","url":"https://kotobank.jp/word/稚児車"},
-        {"name":"KANJIDIC2","url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
-      ]
-    },
-    {
-      "id": "SG-065",
-      "spelling": "不分仕",
-      "reading": "わからずじ",
-      "segments": [["不分","わからず"],["仕","じ"]],
-      "reason": "Wiktionary's reading table for the suffix 仕舞い gives 仕[じ] 舞[ま]い (ジ is a listed on reading of 仕); 不分 writes わからず in kanbun order and stays together.",
-      "sources": [
-        {"name":"English Wiktionary","url":"https://en.wiktionary.org/wiki/仕舞い#Japanese"},
         {"name":"KANJIDIC2","url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
       ]
     },

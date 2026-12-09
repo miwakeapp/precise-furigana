@@ -183,7 +183,8 @@ export function* enumeratePairs(jmdict: Pick<JMdict, "words">): Generator<Pair, 
   }
 }
 
-function addReading(map: ReadingMap, spelling: string, reading: string): void {
+/** Add a distinct reading for a spelling in source order. */
+export function addReading(map: ReadingMap, spelling: string, reading: string): void {
   const readings = map.get(spelling);
   if (readings === undefined) {
     map.set(spelling, [reading]);

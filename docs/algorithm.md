@@ -30,6 +30,7 @@ The input is a spelling and its complete reading. The generator divides the read
 
 Constraints that apply across passes:
 
+- For a regular JMdict verb written with one kanji and okurigana, its <span lang="ja">ず</span> form can read <span lang="ja">不</span> followed by that kanji. For example, <span lang="ja">登る</span> supplies <span lang="ja"><ruby>不登<rt>のぼらず</rt></ruby></span> in <span lang="ja">蛇不登</span>. The aligner matches the full negative reading to the two characters together.
 - Transfers come only from restriction-valid source pairs. Conflicting or ambiguous witnesses are dropped, not resolved.
 - Omitted okurigana joins the preceding character: <span lang="ja">行来</span> follows <span lang="ja">行き来</span> as <span lang="ja"><ruby>行<rt>いき</rt></ruby><ruby>来<rt>き</rt></ruby></span>.
 - The sibling passes run twice. The first run feeds the aligner, so a transferred word can be found inside longer ones. The second runs after every other stage, because a split that a later stage establishes, such as a lexical fact's, would otherwise never reach the entry's other spellings and readings. The second run also carries boundaries between readings of one spelling that differ by a single kana, as <span lang="ja">バンコック</span> does from <span lang="ja">バンコク</span>; it requires that the changed kana could not have crossed a boundary ([src/reading-variants.ts](../src/reading-variants.ts)).

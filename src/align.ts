@@ -18,6 +18,8 @@ export interface AlignerOptions {
   /** Spelling, then reading, to the rules recorded for that word alignment. */
   wordAlignmentRules?: Map<string, Map<string, string[]>>;
   continuativeReadings?: ReadingMap;
+  /** The `ず` form of a verb, keyed by `不` followed by its kanji. */
+  negativeVerbReadings?: ReadingMap;
   weakCharacterReadings?: ReadingMap;
   irregularWordReadings?: ReadingMap;
   phonologicalAlternations?: boolean;
@@ -235,6 +237,7 @@ export function createAligner({
   wordAlignments = new Map(),
   wordAlignmentRules = new Map(),
   continuativeReadings = new Map(),
+  negativeVerbReadings = new Map(),
   weakCharacterReadings = new Map(),
   irregularWordReadings = new Map(),
   phonologicalAlternations = true,
@@ -1277,6 +1280,22 @@ export function createAligner({
               edge.cost,
               edge.rules,
             );
+          }
+          if (character === "不" && spellingIndex + 1 < spellingUnits.length) {
+            const predicate = character + spellingUnits[spellingIndex + 1];
+            for (const negative of negativeVerbReadings.get(predicate) ?? []) {
+              const readEnd = readingData.match(readIndex, normalizeKana(negative));
+              if (readEnd !== undefined && readEnd > readIndex) {
+                addEdge(
+                  sourceId,
+                  spellingIndex + 2,
+                  readEnd,
+                  "morphological",
+                  dictionaryEdgeCost(2) + 1,
+                  ["negative-verb"],
+                );
+              }
+            }
           }
           if (allowFallback && !isKana(character)) {
             for (let readEnd = readIndex + 1; readEnd <= readingUnits.length; ++readEnd) {

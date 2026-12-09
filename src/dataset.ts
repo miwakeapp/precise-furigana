@@ -25,7 +25,7 @@ import {
   joinOmittedParticles,
   omittedParticleSites,
 } from "./variants.ts";
-import { deriveContinuativeReadings } from "./morphology.ts";
+import { deriveVerbReadings } from "./morphology.ts";
 import { deriveWeakReadings, refineAlignment } from "./weak-readings.ts";
 import { deriveNumeralAlignments, deriveNumeralReadings } from "./numerals.ts";
 import { deriveReadingVariantAlignments } from "./reading-variants.ts";
@@ -73,6 +73,7 @@ export const defaultConfiguration = {
   compoundVoicing: true,
   variantTransfers: true,
   continuativeStems: true,
+  negativeVerbs: true,
   weakReadings: true,
   kanaSubstitutions: true,
   numeralTransfers: true,
@@ -665,13 +666,17 @@ function compilePipeline(
     variantTargets.set(fact.spelling, readings);
   }
   const characterReadings = makeCharacterReadings(kanjidic);
+  const verbs =
+    configuration.continuativeStems || configuration.negativeVerbs
+      ? deriveVerbReadings(jmdict)
+      : undefined;
   const alignerOptions = {
     characterReadings,
     wordReadings: makeWordReadings(jmdict),
     irregularWordReadings: makeIrregularWordReadings(jmdict),
-    continuativeReadings: configuration.continuativeStems
-      ? deriveContinuativeReadings(jmdict).readings
-      : new Map<string, string[]>(),
+    continuativeReadings:
+      configuration.continuativeStems && verbs ? verbs.continuatives : new Map<string, string[]>(),
+    negativeVerbReadings: configuration.negativeVerbs ? verbs?.negatives : undefined,
     ...configuration,
   };
   const baseline = createAligner(alignerOptions);

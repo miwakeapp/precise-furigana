@@ -1882,5 +1882,23 @@
       "がない"
     ],
     "category": "sibling reading contracted across a boundary"
+  },
+  {
+    "spelling": "蛇不登",
+    "reading": "へびのぼらず",
+    "segments": [
+      [
+        "蛇",
+        "へび"
+      ],
+      [
+        "不登",
+        "のぼらず"
+      ]
+    ],
+    "category": "negative verb written with 不",
+    "sources": [
+      "https://en.wiktionary.org/w/index.php?title=%E8%9B%87%E4%B8%8D%E7%99%BB&oldid=87958431#Japanese"
+    ]
   }
 ]

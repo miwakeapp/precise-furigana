@@ -28,6 +28,10 @@ if (values.explain) {
         records: pairs.map((pair) => ({
           id: pair.id,
           ...dataset.alignPair(pair),
+          continuativeSource: dataset.continuativeTransfers.find(
+            ({ target }) =>
+              target.id === pair.id && target.spelling === spelling && target.reading === reading,
+          )?.source,
           annotation: dataset.annotations.get(recordKey(pair.id, spelling, reading)),
         })),
       },

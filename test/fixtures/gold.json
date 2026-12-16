@@ -1900,5 +1900,26 @@
     "sources": [
       "https://en.wiktionary.org/w/index.php?title=%E8%9B%87%E4%B8%8D%E7%99%BB&oldid=87958431#Japanese"
     ]
+  },
+  {
+    "spelling": "御座す",
+    "reading": "おます",
+    "segments": [
+      [
+        "御",
+        "お"
+      ],
+      [
+        "座",
+        "ま"
+      ],
+      "す"
+    ],
+    "category": "continuative with omitted okurigana in 御座所",
+    "sources": [
+      "https://kotobank.jp/word/御座-452083",
+      "https://kotobank.jp/word/出で座す-434759",
+      "https://kotobank.jp/word/おます-221983"
+    ]
   }
 ]

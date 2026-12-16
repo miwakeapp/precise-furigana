@@ -25,6 +25,7 @@ import {
   joinOmittedParticles,
   omittedParticleSites,
 } from "./variants.ts";
+import { deriveContinuativeTransfers } from "./continuative-transfers.ts";
 import { deriveVerbReadings } from "./morphology.ts";
 import { deriveWeakReadings, refineAlignment } from "./weak-readings.ts";
 import { deriveNumeralAlignments, deriveNumeralReadings } from "./numerals.ts";
@@ -40,6 +41,7 @@ import { deriveOnReadingSpellingAlignments } from "./on-reading-spelling.ts";
 import { deriveSharedRunAlignments } from "./shared-run-alignments.ts";
 import type { AtejiWitness } from "./ateji.ts";
 import type { CharacterBundleWitness, CharacterReadingBundle } from "./character-readings.ts";
+import type { ContinuativeTransfer } from "./continuative-transfers.ts";
 import type { KoreanWitness } from "./korean-readings.ts";
 import type { CompiledLexicalFact, LexicalFact } from "./lexical-evidence.ts";
 import type { ListedPhonologyWitness } from "./listed-phonology.ts";
@@ -73,6 +75,7 @@ export const defaultConfiguration = {
   compoundVoicing: true,
   variantTransfers: true,
   continuativeStems: true,
+  continuativeTransfers: true,
   negativeVerbs: true,
   weakReadings: true,
   kanaSubstitutions: true,
@@ -142,6 +145,7 @@ export type LateWitness<Witness> = Witness & { lexicalContexts?: string[] };
 export interface AlignmentPipeline {
   configuration: Configuration;
   variantTransfers: VariantTransfer[];
+  continuativeTransfers: ContinuativeTransfer[];
   supplementaryVariants: VariantTransfer[];
   weakReadings: WeakReadingWitness[];
   numeralTransfers: NumeralAlignmentWitness[];
@@ -1055,18 +1059,29 @@ function compilePipeline(
           "attested-reading-variant",
         )
     : alignSharedRuns;
-  // Any stage can cut beside an omitted particle, so the grouping is applied last.
+  // Any stage can cut beside an omitted particle. Suppress such cuts before
+  // borrowing boundaries from a different entry and again on the final result.
   const omittedParticles = configuration.variantTransfers
     ? deriveOmittedParticles(jmdict, characterReadings)
     : undefined;
-  const align: Aligner =
-    omittedParticles === undefined
-      ? alignSiblings
-      : (spelling, reading) =>
-          joinOmittedParticles(
-            alignSiblings(spelling, reading),
-            omittedParticleSites(omittedParticles, spelling, reading),
-          );
+  function withOmittedParticles(aligner: Aligner): Aligner {
+    if (!omittedParticles) return aligner;
+    return (spelling, reading) =>
+      joinOmittedParticles(
+        aligner(spelling, reading),
+        omittedParticleSites(omittedParticles, spelling, reading),
+      );
+  }
+  const continuatives: PassResult<ContinuativeTransfer> = configuration.continuativeTransfers
+    ? deriveContinuativeTransfers(jmdict, withOmittedParticles(alignSiblings))
+    : { wordAlignments: new Map(), witnesses: [] };
+  const align = withOmittedParticles((spelling, reading) =>
+    applyRefinement(
+      alignSiblings(spelling, reading),
+      continuatives.wordAlignments.get(spelling)?.get(reading),
+      "continuative-transfer",
+    ),
+  );
   type LateSequence = ReturnType<typeof compileLateSequence>;
   const lateWitnesses = <Name extends Exclude<keyof LateSequence, "align">>(name: Name) =>
     mergeLateWitnesses<LateSequence[Name]["witnesses"][number]>(
@@ -1076,6 +1091,7 @@ function compilePipeline(
   return {
     configuration,
     variantTransfers: transfers,
+    continuativeTransfers: continuatives.witnesses,
     supplementaryVariants: supplementaryVariants.transfers,
     weakReadings: weak.witnesses,
     numeralTransfers: numerals.witnesses,

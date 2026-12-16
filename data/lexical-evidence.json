@@ -8550,16 +8550,6 @@
       ]
     },
     {
-      "id": "WG-068",
-      "spelling": "御座",
-      "reading": "おわ",
-      "segments": [["御","お"],["座","わ"]],
-      "reason": "The explicit 御%座す/お%わす declaration retains the literal す; removing only that same suffix gives the proposed 御お/座わ unit.",
-      "sources": [
-        {"name":"English Wiktionary: pinned explicit local reading allocation","url":"https://en.wiktionary.org/w/index.php?title=%E5%BE%A1&oldid=93450938#Japanese"}
-      ]
-    },
-    {
       "id": "WG-069",
       "spelling": "御息所",
       "reading": "みやすどころ",
@@ -9111,16 +9101,6 @@
       "reason": "The pinned source explicitly assigns 姫ひい / 様さま in this exact local spelling/reading. The allocation has coherent local sound ownership; it is retained as a word-specific graphic fact, without promoting the unusual components to global character readings or claiming a unique etymology.",
       "sources": [
         {"name":"English Wiktionary: pinned explicit local reading allocation","url":"https://en.wiktionary.org/w/index.php?title=%E3%81%95%E3%81%BE&oldid=92197569#Japanese"}
-      ]
-    },
-    {
-      "id": "WG-125",
-      "spelling": "日和",
-      "reading": "ひよ",
-      "segments": [["日","ひ"],["和","よ"]],
-      "reason": "The source explicitly gives 日%和る/ひ%よる. The identical literal suffix る is removed from the local stem scope while the named internal cut is retained.",
-      "sources": [
-        {"name":"English Wiktionary: pinned explicit local reading allocation","url":"https://en.wiktionary.org/w/index.php?title=%E6%97%A5%E5%92%8C%E8%A6%8B&oldid=92366367#Japanese"}
       ]
     },
     {
@@ -20050,18 +20030,6 @@
       ]
     },
     {
-      "id": "PC872-012",
-      "spelling": "吹雪く",
-      "reading": "ふぶく",
-      "segments": [["吹","ふ"],["雪","ぶ"],"く"],
-      "reason": "The frozen 雪 primary page explicitly allocates the noun 吹ふ/雪ぶき. JMdict independently lists the corresponding verb 吹雪く/ふぶく. Its inflecting final く is written literally, retaining the noun's first component and the exact remaining 雪ぶ stem locally. Exact word-local evidence only; no reusableSegments, new reading inventory or general phonological rule. Existing accepted cuts elsewhere in this word are retained.",
-      "sources": [
-        {"url":"https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261005200550"},
-        {"url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"},
-        {"url":"https://en.wiktionary.org/w/index.php?oldid=92672389"}
-      ]
-    },
-    {
       "id": "PC872-013",
       "spelling": "水べ",
       "reading": "すいへん",
@@ -24423,28 +24391,6 @@
       ]
     },
     {
-      "id": "SR-253",
-      "spelling": "息吹く",
-      "reading": "いぶく",
-      "segments": [["息","い"],["吹","ぶ"],"く"],
-      "reason": "Daijisen's headword い‐ぶ・く【息吹く／▽気吹く】 divides the word, and Nihon Kokugo Daijiten notes that い means breath; 吹 is kun ふ.く with rendaku.",
-      "sources": [
-        {"name":"Kotobank (デジタル大辞泉, 精選版 日本国語大辞典)","url":"https://kotobank.jp/word/息吹く"},
-        {"name":"KANJIDIC2","url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
-      ]
-    },
-    {
-      "id": "SR-254",
-      "spelling": "気吹く",
-      "reading": "いぶく",
-      "segments": [["気","い"],["吹","ぶ"],"く"],
-      "reason": "Daijisen's headword い‐ぶ・く【息吹く／▽気吹く】 divides the word, and Nihon Kokugo Daijiten notes that い means breath; 吹 is kun ふ.く with rendaku.",
-      "sources": [
-        {"name":"Kotobank (デジタル大辞泉, 精選版 日本国語大辞典)","url":"https://kotobank.jp/word/息吹く"},
-        {"name":"KANJIDIC2","url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
-      ]
-    },
-    {
       "id": "SR-255",
       "spelling": "栩葺き",
       "reading": "とちぶき",
@@ -26110,16 +26056,6 @@
       "reason": "Wiktionary's reading table for 景色 gives け for 景 (shortened from けい) and しき for 色; け is voiced by rendaku after 雨.",
       "sources": [
         {"name":"English Wiktionary","url":"https://en.wiktionary.org/wiki/景色#Japanese"}
-      ]
-    },
-    {
-      "id": "SR-411",
-      "spelling": "彩色く",
-      "reading": "さいしく",
-      "segments": [["彩","さい"],["色","し"],"く"],
-      "reason": "Daijisen's headword is さい‐し・く【彩色く】, a verb made from 彩色 さいしき, so 彩 is さい and 色 keeps し of しき with its last kana inflecting as the written く.",
-      "sources": [
-        {"name":"Kotobank","url":"https://kotobank.jp/word/彩色く"}
       ]
     },
     {
@@ -30075,16 +30011,6 @@
       "reason": "Wiktionary's reading table for this word assigns 浮 む, 腫 く.",
       "sources": [
         {"name":"English Wiktionary","url":"https://en.wiktionary.org/w/index.php?title=%E6%B5%AE%E8%85%AB%E3%81%BF&oldid=82832826#Japanese"}
-      ]
-    },
-    {
-      "id": "WT-06",
-      "spelling": "浮腫む",
-      "reading": "むくむ",
-      "segments": [["浮","む"],["腫","く"],"む"],
-      "reason": "Wiktionary's reading table for this word assigns 浮 む, 腫 く.",
-      "sources": [
-        {"name":"English Wiktionary","url":"https://en.wiktionary.org/w/index.php?title=%E6%B5%AE%E8%85%AB%E3%82%80&oldid=92271313#Japanese"}
       ]
     },
     {

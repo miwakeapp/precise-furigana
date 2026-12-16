@@ -8,6 +8,7 @@ const switches = {
   "no-variants": "variantTransfers",
   "no-compound-voicing": "compoundVoicing",
   "no-continuatives": "continuativeStems",
+  "no-continuative-transfers": "continuativeTransfers",
   "no-negative-verbs": "negativeVerbs",
   "no-weak-readings": "weakReadings",
   "no-kana-substitutions": "kanaSubstitutions",

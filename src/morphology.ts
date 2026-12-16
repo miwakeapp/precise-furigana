@@ -1,6 +1,6 @@
 import { isKana, normalizeKana, splitGraphemes } from "./kana.ts";
 import { addReading, enumeratePairs } from "./sources.ts";
-import type { JMdict, ReadingMap } from "./types.ts";
+import type { JMdict, JMdictWord, Pair, ReadingMap } from "./types.ts";
 
 /** A regular verb whose continuative form gives its kanji the reading `stem`. */
 export interface ContinuativeWitness {
@@ -46,6 +46,32 @@ function allows(restrictions: string[], text: string): boolean {
   return restrictions.includes("*") || restrictions.includes(text);
 }
 
+function applicablePartsOfSpeech(word: JMdictWord, pair: Pair): Set<string> {
+  const senses = word.sense.filter(
+    (sense) =>
+      allows(sense.appliesToKanji, pair.spelling) && allows(sense.appliesToKana, pair.reading),
+  );
+  return new Set(senses.flatMap((sense) => sense.partOfSpeech));
+}
+
+/** The kana folded into the last kanji when a verb's continuative is written without okurigana. */
+export function compoundContinuativeEnding(word: JMdictWord, pair: Pair): string | undefined {
+  const parts = applicablePartsOfSpeech(word, pair);
+  const classes = [...parts].filter(isVerbClass);
+  const ending = pair.spelling.at(-1);
+  // Classical `おわす` and dialectal `おます` (also in the copula `でおます`) share
+  // the す → し alternation. JMdict gives the latter verb no regular conjugation class.
+  if (classes.length === 0 && (parts.has("aux-v") || parts.has("cop"))) {
+    return ending === "す" ? "し" : undefined;
+  }
+  if (classes.length !== 1) return undefined;
+  if (classes[0] === "vs-c" && ending === "す") return "し";
+  // Yodan and godan verbs have the same continuative endings.
+  const forms = regularEndings.get(classes[0].replace(/^v4/u, "v5"));
+  if (!forms || forms[0] !== ending || !forms[1]) return undefined;
+  return forms[1];
+}
+
 function isVerbClass(partOfSpeech: string): boolean {
   return /^v(?:[1-5]|[knrsz])/u.test(partOfSpeech);
 }
@@ -76,11 +102,7 @@ export function deriveVerbReadings(jmdict: JMdict): VerbReadings {
     for (const pair of pairs) {
       if (pair.readingTags.some((tag) => tag === "ik" || tag === "sk") || !isKana(pair.reading))
         continue;
-      const senses = word.sense.filter(
-        (sense) =>
-          allows(sense.appliesToKanji, pair.spelling) && allows(sense.appliesToKana, pair.reading),
-      );
-      const partsOfSpeech = new Set(senses.flatMap((sense) => sense.partOfSpeech));
+      const partsOfSpeech = applicablePartsOfSpeech(word, pair);
       const classes = [...partsOfSpeech].filter(isVerbClass);
       const normalizedReading = normalizeKana(pair.reading);
       if (classes.length > 0) verbReadings.add(normalizedReading);

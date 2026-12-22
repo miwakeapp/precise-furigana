@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "repository": "https://github.com/scriptin/jmdict-simplified",
   "release": {
-    "tag": "3.6.2+20261215195728",
-    "url": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261215195728",
-    "publishedAt": "2026-12-15T19:57:39Z"
+    "tag": "3.6.2+20261221203755",
+    "url": "https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2%2B20261221203755",
+    "publishedAt": "2026-12-21T20:38:06Z"
   },
   "license": {
     "id": "CC-BY-SA-4.0",
@@ -14,25 +14,25 @@
   },
   "sources": {
     "jmdict": {
-      "asset": "jmdict-all-3.6.2+20261215195728.json.tgz",
-      "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261215195728/jmdict-all-3.6.2%2B20261215195728.json.tgz",
-      "sha256": "35869bc6178b91a8e20ab6bdabcf63f29113a0e657443daf7f9d460364c85ff8",
-      "bytes": 25188865,
-      "file": "jmdict-all-3.6.2+20261215195728.json",
-      "jsonSHA256": "ae43e05f842d6c51d7b19bd49a4159e364b98145d7f4bf01718dc6e6614bde26",
+      "asset": "jmdict-all-3.6.2+20261221203755.json.tgz",
+      "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261221203755/jmdict-all-3.6.2%2B20261221203755.json.tgz",
+      "sha256": "3a3efb007c4e5f02dabc70f92fdb272b9ce0f4bb578386c9960cfeedbc7168bb",
+      "bytes": 25192913,
+      "file": "jmdict-all-3.6.2+20261221203755.json",
+      "jsonSHA256": "df8b7c7a145332fb427a9816a6a01b36d895937ce19f81a6ff8ceb49d46e53a0",
       "version": "3.6.2",
-      "dictDate": "2026-12-15",
-      "entryCount": 219524
+      "dictDate": "2026-12-21",
+      "entryCount": 219544
     },
     "kanjidic": {
-      "asset": "kanjidic2-all-3.6.2+20261215195728.json.tgz",
-      "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261215195728/kanjidic2-all-3.6.2%2B20261215195728.json.tgz",
-      "sha256": "ced285560c2bd28d9e74ca07d3f19e813dece4e54ab391d2fea85fd311a6e65a",
-      "bytes": 1552916,
-      "file": "kanjidic2-all-3.6.2+20261215195728.json",
-      "jsonSHA256": "e0a35f5f07640926e853207169999aadc9a962a7c068caf9af3862644c108452",
+      "asset": "kanjidic2-all-3.6.2+20261221203755.json.tgz",
+      "url": "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261221203755/kanjidic2-all-3.6.2%2B20261221203755.json.tgz",
+      "sha256": "90b9e613a26be8ffc21160021673f6895644509302b66013eaa706acfc5fb6ff",
+      "bytes": 1552918,
+      "file": "kanjidic2-all-3.6.2+20261221203755.json",
+      "jsonSHA256": "80f2ea16b35d7a6587f3041ea089e8e8f5025c853a1eb40844c6b4303de8b53a",
       "version": "3.6.2",
-      "dictDate": "2026-12-15",
+      "dictDate": "2026-12-21",
       "entryCount": 13108
     }
   },

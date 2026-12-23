@@ -99,7 +99,9 @@ These are the instructions for whoever reviews an update, in CI or locally. A re
 - A stale annotation, whose pair has left JMdict: remove it from `data/annotations.json`, or move it to the pair's new ID or spelling if the entry was only renumbered or respelled.
 - A segmentation that became coarser or incompatible: use `npm run inspect -- <spelling> <reading> --explain` to find out why. If the new result is wrong, fix it with a lexical fact or an annotation as in [Correct an alignment](#correct-an-alignment). If it is right, or you cannot tell, say so in the notes and change nothing.
 - A regression fixture that fails: investigate, but do not edit the fixture unless JMdict removed its pair.
-- Review each new record with kanji sharing furigana. This may be the only time someone checks its grouping.
+- Limit grouping review to the report's “New records with kanji sharing furigana” section. If that section is absent, skip this step and omit grouping from the notes.
+
+  Research every record in the section. If the list is truncated, find the remaining records in `.cache/update/changes.jsonl` by looking for additions where one ruby segment covers multiple kanji, excluding `mispaired` records.
 
   1. Search `data/lexical-evidence.json` for the same kanji, including in longer words and related inflections.
   1. Look up the word and its plausible components in Kotobank's dictionaries and Wiktionary. Include written okurigana in the lookup. For example, in <span lang="ja">御座す</span> read <span lang="ja">おます</span>, check <span lang="ja">座す</span> read <span lang="ja">ます</span> and the related form <span lang="ja">御座</span> read <span lang="ja">おまし</span>. A matching prefix gives a split to investigate. Each side needs support.

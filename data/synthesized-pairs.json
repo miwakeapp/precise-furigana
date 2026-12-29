@@ -3246,6 +3246,12 @@
     "note": "Particle variant: the spelling writes が where the entry has を. It reads as written, but 先が見る looks like an error for 先を見る, so it is not proposed."
   },
   {
+    "id": "2873838",
+    "spelling": "バターナッツ南瓜",
+    "reading": "バターナッツかぼちゃ",
+    "note": "Loanword kana variant: JMdict's readings drop the initial バ or write バターナット for バターナッツ, and none fits the spelling; the reading follows the spelling's ッツ. 南瓜 is かぼちゃ, as in JMdict's own readings."
+  },
+  {
     "id": "5741603",
     "spelling": "坊つちやん",
     "reading": "ぼつちやん",

@@ -30222,6 +30222,17 @@
       "sources": [
         {"name":"English Wiktionary","url":"https://en.wiktionary.org/w/index.php?title=%E4%BA%94%E5%8D%81%E9%9B%86&oldid=86481743#Japanese"}
       ]
+    },
+    {
+      "id": "U2026-12-28-1",
+      "spelling": "掻取",
+      "reading": "かいどり",
+      "segments": [["掻","かい"],["取","どり"]],
+      "reason": "デジタル大辞泉 and 精選版 日本国語大辞典 both divide the headword as かい‐どり. KANJIDIC2 lists -ど.り for 取, so with the okurigana omitted, 掻 takes かい and 取 takes どり.",
+      "sources": [
+        {"name":"Kotobank","url":"https://kotobank.jp/word/掻取-458193"},
+        {"name":"KANJIDIC2","url":"https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"}
+      ]
     }
   ]
 }

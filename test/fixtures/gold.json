@@ -1921,5 +1921,23 @@
       "https://kotobank.jp/word/出で座す-434759",
       "https://kotobank.jp/word/おます-221983"
     ]
+  },
+  {
+    "spelling": "掻取",
+    "reading": "かいどり",
+    "segments": [
+      [
+        "掻",
+        "かい"
+      ],
+      [
+        "取",
+        "どり"
+      ]
+    ],
+    "category": "omitted okurigana in 掻い取り",
+    "sources": [
+      "https://kotobank.jp/word/掻取-458193"
+    ]
   }
 ]
